@@ -1,0 +1,21 @@
+/* Opt-in and withdrawal share a single dialog in both app modes. */
+button.rpCountOpen,#welcome button.rpCountOpen,#studio button.rpCountOpen,#dialog button.rpCountOpen{font:inherit;font-size:14px;font-weight:550;letter-spacing:0;line-height:1.35;display:inline-flex;align-items:center;justify-content:flex-start;min-height:38px;height:auto;border:0;color:#2352bd;background:transparent;box-shadow:none;padding:6px 3px 6px 0;gap:7px;text-align:left;max-width:100%;border-radius:5px;vertical-align:middle;white-space:normal}
+.rpCountOpen:before{content:"";display:inline-block;box-sizing:border-box;border:1.5px solid currentColor;width:13px;height:13px;border-radius:50%;flex-shrink:0}
+.rpCountOpen[data-status=on]:before{background:#00825f;box-shadow:inset 0 0 0 2px #fff;border-color:#00825f}
+.rpCountOpen[data-status=paused]:before{background:#b64b18;border-color:#b64b18}
+button.rpCountOpen:hover{text-decoration:underline;text-underline-offset:3px}
+#welcome .hero button.rpCountOpen{margin-top:4px}
+#studio footer{gap:8px 16px;flex-wrap:wrap}
+#dialog .rpCountOpen[data-reason=privacy],#dialog .rpCountOpen[data-reason=export]{display:flex;margin:4px auto 0}
+#countInfo{font-size:15px;color:#182e4b;max-width:min(94vw,548px);width:100%;border:1px solid #d8e2f4;border-radius:20px;padding:25px 27px;background:white;max-height:90vh;max-height:90dvh;overflow:auto;overscroll-behavior:contain;box-shadow:0 18px 70px #14244633}
+#countInfo::backdrop{background:#101f4066}
+#countInfo .ciHeader,#countInfo .ciChoices{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+#countInfo h2{font-size:24px;line-height:1.25;flex:1;letter-spacing:-.55px;margin:0}
+#countInfo p{font-size:15px;line-height:1.53;color:#394f6a;margin:14px 0}
+#countInfo #ciStatus{font-size:14px;padding:12px 14px;border-radius:10px;color:#234071;background:#eff5ff}
+#countInfo .ciChoices{justify-content:flex-end}
+#countInfo .ciChoices button{min-height:44px;height:auto;justify-content:center;white-space:normal;font-size:15px;padding:10px 15px}
+#countInfo #ciClose{font-size:25px;line-height:1;width:40px;height:40px;display:grid;place-content:center;color:#374d6d;background:#f2f5f9;padding:0;border:0}
+#countInfo a{color:#194ab8;text-underline-offset:3px}
+#countInfo :focus-visible,.rpCountOpen:focus-visible{outline:3px solid #235ce1;outline-offset:3px}
+@media(max-width:500px){#countInfo{padding:18px 17px}#countInfo h2{font-size:21px}#countInfo .ciChoices button{flex:1 1 auto}#countInfo p{margin:10px 0;font-size:14px}}

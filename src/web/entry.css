@@ -1,0 +1,44 @@
+
+#takeaway{margin:0 0 44px;color:#132441;border-radius:20px;background:#f1f6ff;padding:28px 30px}
+#shareRinse{margin:-10px 0 -10px auto;min-height:44px;flex-shrink:0;gap:7px;color:#1c4fcd;border:0;background:none;border-radius:10px;font-size:14px;line-height:1.22;padding:8px 6px}
+#shareRinse:hover{background:#edf3ff}
+#welcome footer{gap:10px 22px;flex-wrap:wrap}
+#switchMode{font-weight:600;min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:4px}
+#shareRinse svg,#publicShare svg{width:18px;height:18px}
+#publicShare{width:min(92vw,425px);padding:22px 24px 24px;box-sizing:border-box;max-height:90vh;max-height:90dvh;overflow:auto;color:#132441;background:white;margin:auto;overscroll-behavior:contain}
+#publicShare[open]{position:fixed;inset:0;z-index:1000}
+#publicShare .shareHead{display:flex;align-items:center;gap:10px;justify-content:space-between}
+#publicShare h2{font-size:1.38rem;line-height:1.2;letter-spacing:-.025em}
+#publicShare #closeShare{background:#f2f5fa;padding:0;border:0;width:44px;height:44px;min-height:44px;justify-content:center;border-radius:50%;flex-shrink:0}
+#publicShare #closeShare:hover{background:#e6edfc}
+#publicShare #shareHint,#publicShare #shareResult{font-size:1rem;color:#495f7e;line-height:1.55;margin:10px 0 0}
+#publicShare #homeQR{display:block;width:205px;max-width:100%;height:auto;margin:17px auto 11px;image-rendering:pixelated;outline:1px solid #dce4f0;border-radius:12px}
+#publicShare #cleanLink{text-align:center;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all;line-height:1.5;font-size:14px;color:#2b4669}
+#publicShare .sendChoices{display:flex;gap:10px;flex-wrap:wrap;margin-top:19px}
+#publicShare .sendChoices button{flex:1 1 125px;min-width:0;padding:11px 8px;min-height:46px;justify-content:center;gap:8px;font-size:1rem}
+#publicShare #shareResult{color:#1649c5;font-size:.9375rem;text-align:center}
+#publicShare #shareResult:empty{display:none}
+@media(max-width:380px){#publicShare{padding:16px}.hero .eyebrow{letter-spacing:0;gap:6px}.hero .eyebrow:before{width:15px}#shareRinse{padding-inline:3px;gap:4px}}
+@media(max-width:343px){.hero .eyebrow:before{display:none}#publicShare .sendChoices button{font-size:14px;flex:1 1 105px}}
+@media(max-height:530px){#publicShare #homeQR{width:164px;margin:10px auto}#publicShare{padding-block:12px}}
+#takeaway .quick{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+#takeaway .quick>img{width:52px;height:52px}
+#takeaway h2{font-size:1.28rem;line-height:1.25;margin:0 0 5px;letter-spacing:-.035em}
+#takeaway p{font-size:1rem;line-height:1.55;margin:0;color:#475a75}
+#takeaway .quickText{flex:1;min-width:min(260px,100%)}
+#takeaway .choices{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+#takeaway .choices a,#takeaway .choices button{border-radius:10px;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 14px;font-size:.9375rem;font-weight:600;line-height:1.4;text-decoration:none;color:#132441;background:white;border:1px solid #c9d7f0}
+#takeaway .choices button.primary{background:#1f50dd;border-color:#1f50dd;color:white}
+#takeaway .choices button:hover,#takeaway .choices a:hover{border-color:#1f50dd}
+#takeaway .choices button.primary:hover{background:#1543be}
+#takeaway a:focus-visible,#takeaway button:focus-visible{outline:3px solid #0b5eda;outline-offset:4px}
+#takeaway .choices button[hidden]{display:none!important}
+#takeaway .choices svg{width:18px;height:18px;flex-shrink:0}
+#takeaway #installNotes{border-top:1px solid #d4dff4;padding-top:18px;margin-top:20px}
+#takeaway #installNotes strong{color:#132441}
+#takeaway #installNotes p+p{margin-top:8px}
+#takeaway #copyResult:not(:empty){margin-top:14px;color:#1543be;overflow-wrap:anywhere}
+#feedbackLink{color:#173fb9;font-weight:650;white-space:normal;text-decoration:underline;text-underline-offset:4px;display:inline-block;margin-top:8px;min-height:30px}
+@media(max-width:1050px){#takeaway .quickText{flex:1 1 60%}#takeaway .choices{flex-basis:100%;padding-left:70px}}
+@media(max-width:700px){#takeaway{padding:22px 18px;margin:0 0 30px}#takeaway .choices{padding:0}#takeaway .quick{gap:14px}#takeaway .quickText{min-width:0}#takeaway .quick>img{width:40px;height:40px}#takeaway .choices button,#takeaway .choices a{padding:9px 11px;font-size:.9rem}#takeaway .quickText p{font-size:.94rem}}
+@media(max-width:420px){#takeaway .choices{width:100%;display:grid;grid-template-columns:1fr 1fr}#takeaway .choices button,#takeaway .choices a{justify-content:center;min-width:0;padding:8px}#takeaway .choices .primary{grid-column:1 / -1}#takeaway .choices svg{width:16px;height:16px}}

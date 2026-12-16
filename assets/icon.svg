@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="RinsePair">
+  <title>RinsePair</title>
+  <rect width="36" height="36" rx="10" fill="#2056db"/>
+  <path fill="#fff" d="M7 10a3 3 0 0 1 3-3h10l-8 22h-2a3 3 0 0 1-3-3z"/>
+  <path fill="#81ebda" d="M24 7h2a3 3 0 0 1 3 3v16a3 3 0 0 1-3 3H16z"/>
+</svg>

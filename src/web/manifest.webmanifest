@@ -1,0 +1,47 @@
+{
+  "id": "/",
+  "name": "RinsePair",
+  "short_name": "RinsePair",
+  "description": "Pair before and after cleaning photos and export a branded PDF or JPG for free. Photos stay on your device. No sign-up required.",
+  "lang": "en",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1f50dd",
+  "categories": [
+    "business",
+    "productivity",
+    "photo"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/demo.png",
+      "sizes": "1440x1000",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Cleaning report overview with an AI-generated driveway comparison"
+    },
+    {
+      "src": "/mobile.png",
+      "sizes": "390x840",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Mobile layout with the trial and AI-generated driveway comparison"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# Generated files and local services
+/dist/
+/coverage/
+/node_modules/
+.wrangler/
+.sites-runtime/
+.openai/
+.env
+.env.*
+.dev.vars*
+*.log
+.DS_Store
+._*
+# No field work, contacts, database files or backups
+*.rinsepair
+*.sqlite*
+*.db
+*.csv
+*.pdf
+*.zip
+*.tar
+*.tar.gz
+*.bundle
+*.key
+*.pem
+*.p12
+*.pfx
+*Activity*.json
+/private/
+/outputs/
+/work/
+/photos/
+/reports/
+/snapshots/
+/outreach/

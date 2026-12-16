@@ -1,0 +1,13 @@
+{
+  "name": "rinsepair",
+  "private": true,
+  "description": "Reviewed photo comparisons for volunteer cleanups and cleaning crews",
+  "engines": { "node": ">=22.13.0" },
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/build.mjs && node scripts/preview.mjs",
+    "test": "node scripts/build.mjs && node --test test/*.test.mjs",
+    "check:release": "node scripts/build.mjs && node scripts/check-release.mjs"
+  }
+}
